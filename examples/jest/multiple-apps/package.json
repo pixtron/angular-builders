@@ -13,13 +13,13 @@
   "private": true,
   "dependencies": {
     "@angular/animations": "16.1.5",
-    "@angular/common": "16.1.5",
+    "@angular/common": "20.3.34",
     "@angular/compiler": "16.1.5",
     "@angular/core": "16.1.5",
     "@angular/forms": "16.1.5",
     "@angular/platform-browser": "16.1.5",
     "@angular/platform-browser-dynamic": "16.1.5",
-    "@angular/router": "16.1.5",
+    "@angular/router": "20.3.33",
     "rxjs": "7.8.1",
     "tslib": "2.6.0",
     "zone.js": "0.13.1"
